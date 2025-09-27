@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Giới thiệu bản thân</title>
+  <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+      <nav>
+        <a href="#gioithieu">Giới thiệu bản thân</a>
+        <a href="#lienhe">Gửi thông tin và liên hệ</a>
+    </nav>
+  <!-- Câu 1: Tiêu đề phân cấp bằng h1, h2, h3, h4 -->
+  <h1 style="color:#CAEDFF;">Trang giới thiệu bản thân</h1>
+
+  <!-- Câu 2: Dùng div tách thành 2 phần -->
+  <div class="box" id="gioithieu">
+    <h2 style="color:#D8B4F8;">Giới thiệu bản thân</h2>
+
+    <!-- Câu 4: Ảnh đại diện với src, alt, width, height -->
+    <img class="avatar" src="images/avatar.jpg" alt="Ảnh đại diện của tôi" width="120" height="120" style="display:block; margin:auto;"/>
+
+    <!-- Câu 3: Nội dung bằng ul/ol/li -->
+    <h3 style="color:#FFC7EA;">Thông tin cơ bản</h3>
+    <ul>
+      <li>Tên: Nguyễn Duy Phương</li>
+      <li>Năm sinh: 2003</li>
+      <li>Chuyên ngành: Công nghệ thông tin Việt-Nhật</li>
+    </ul>
+
+    <h3 style="color:#FFC7EA;">Sở thích</h3>
+    <h4>Món ăn</h4>
+    <ol>
+      <li>Quả na</li>
+      <li>Bò nấu thơm</li>
+      <li>Bánh dừa nướng</li>
+    </ol>
+
+    <h4>Giải trí</h4>
+    <ul>
+      <li><strong>Trò chơi</strong>
+        <ul>
+          <li>Đá bi</li>
+          <li>Gym</li>
+          <li>genshinimpark</li>
+        </ul>
+      </li>
+      <li><strong>Bài hát yêu thích</strong>
+        <ul>
+          <li>Đôi mắt</li>
+          <li>Bối rối</li>
+          <li>Anh lỗi rồi</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h3 style="color:#FFC7EA;">Mục tiêu của bản thân</h3>
+ 
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Mục tiêu</th>
+            <th>Thời hạn</th>
+            <th>Hoàn thành</th>
+        </tr>
+        <tr>
+            <td>Học hỏi công nghệ webu</td>
+            <td>25/10/2025</td>
+            <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+            <td>Rèn luyện tiếng Anh mỗi ngày</td>
+            <td>01/10/2025</td>
+            <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+            <td>Tìm kiếm cơ hội thực tập</td>
+            <td>01/01/2026</td>
+            <td><input type="checkbox"></td>
+        </tr>
+    </table>
+
+    <div class="clear"></div>
+  </div>
+<div class="box" id="lienhe">
+     <h2 style="color:#D8B4F8;">Gửi thông tin và giao lưu cùng tôi</h2>
+    <form>
+        <label for="name">Họ và tên:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="message">Tin nhắn:</label><br>
+        <textarea id="message" name="message" rows="5" cols="50"></textarea><br><br>
+
+        <label>Giới tính:</label><br>
+        <input type="radio" id="male" name="gender" value="Nam">
+        <label for="male">Nam</label>
+        <input type="radio" id="female" name="gender" value="Nữ">
+        <label for="female">Nữ</label><br><br>
+
+        <label>Sở thích:</label><br>
+        <input type="checkbox" id="music" name="hobby" value="Nghe nhạc">
+        <label for="music">Nghe nhạc</label>
+        <input type="checkbox" id="swim" name="hobby" value="Bơi lội">
+        <label for="swim">Bơi lội</label>
+        <input type="checkbox" id="sea" name="hobby" value="Biển">
+        <label for="sea">Biển</label><br><br>
+
+        <label for="major">Ngành:</label>
+        <select id="major" name="major">
+            <option value="Khoa học máy tính">Khoa học Máy tính</option>
+            <option value="Truyền thông đa phương tiện">Truyền thông đa phương tiện</option>
+            <option value="Thương mại điện tử">Thương mại điện tử</option>
+            <option value="Khoa học dữ liệu">Khoa học dữ liệu</option>
+            <option value="Mạng máy tính và TTDL">Mạng máy tính và TTDL</option>
+            <option value="Kỹ thuật phần mềm">Kỹ thuật phần mềm</option>
+            <option value="Hệ thống thông tin">Hệ thống thông tin</option>
+            <option value="Hệ thống thông tin (CTTT)">Hệ thống thông tin (CTTT)</option>
+            <option value="Kỹ thuật máy tính">Kỹ thuật máy tính</option>
+            <option value="Trí tuệ nhân tạo">Trí tuệ nhân tạo</option>
+            <option value="Công nghệ thông tin">Công nghệ thông tin</option>
+            <option value="Công nghệ thông tin Việt-Nhật">Công nghệ thông tin Việt-Nhật</option>
+            <option value="An toàn thông tin">An toàn thông tin</option>
+            <option value="Thiết kế vi mạch">Thiết kế vi mạch</option>
+        </select><br><br>
+
+        <input type="submit" value="Gửi">
+    </form>
+    </ul>
+     </div>
+      <footer>
+        <p>@2024 22521165 Nguyễn Duy Phương</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+.box { padding: 16px; border: 1px solid #ccc; margin-bottom: 16px; }
+.avatar { float: left; margin-right: 12px; }
+.clear { clear: both; }
+ h1, h2, h3, h4 {
+    font-size: 24px;
+     text-shadow: -1px -1px 0 black,  
+                 1px -1px 0 black,
+                 -1px  1px 0 black,
+                  1px  1px 0 black;
+        }
+#gioithieu {
+    background-color: #F3FDE8;
+    padding: 20px;
+        }
+#lienhe {
+     background-image: url('images.png');
+     background-repeat: repeat;
+    text-align: center;
+    padding: 20px;
+        }
+ table {
+     border-collapse: collapse;
+     width: 600px;
+        }
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+        }
+th {background-color: #ffffff;}
+h3 {
+    margin-bottom: 5px;
+    }
+
+
+nav {
+    background-color: #d4f2f4;
+    padding: 12px 0;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: #0b0848;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+
+nav a:hover {
+    background-color: #0b0848;
+    color: #ffffff;
+}
+
+
+nav a:active, nav a:focus {
+    background-color: #0b0848;
+    color: #ffffff;
+}
+footer {
+    background-color: #d4f2f4;
+    color: #0b0848;
+    padding: 10px;
+    text-align: center;
+}
+
+
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
